@@ -1,0 +1,2 @@
+num_nodes,num_edges,avg_degree,avg_degree_centrality,avg_closeness_centrality,avg_eigenvector_centrality,avg_clustering_coefficient,graph_diameter,avg_path_length,fiedler_value,fiedler_value_LCC,num_zero_eigenvalues,largest_eigenvalue,smallest_eigenvalue,modularity_score,num_communities
+357,5042,28.246498599439775,0.07934409718943757,0.43101102589974827,0.009710859567735881,0.21976369472437587,5,2.348487709690618,0.0,0.14103757222468843,3,36.06381904624982,0.0,2.486528397262024,8

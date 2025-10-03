@@ -1,0 +1,3 @@
+condition,bb_edges,ff_edges,bf_edges,total_edges,bf_ratio_0to1,bf_ratio_delta_vs_healthy
+healthy,1558,913,5042,7513,0.6711034207373885,
+caries,670,3027,4772,8469,0.5634667611288228,-0.10763665960856572

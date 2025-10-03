@@ -1,0 +1,9 @@
+community_id,size,bacteria_count,fungi_count,bacteria_fraction,fungi_fraction,label,internal_edges,internal_density,top3_influential
+0,187,28,159,0.1497326203208556,0.8502673796791443,fungi-dominant,1031,0.05928353746190558,Fungi__g__Coprinopsis(0.221);Fungi__g__Zygoascus(0.219);Fungi__g__Jaminaea(0.217)
+5,2,0,2,0.0,1.0,fungi-dominant,1,1.0,Fungi__g__Aspergillus(0.707);Fungi__g__Cladosporium(0.707)
+6,1,0,1,0.0,1.0,fungi-dominant,0,0.0,Fungi__g__Sterigmatomyces(1.000)
+7,1,0,1,0.0,1.0,fungi-dominant,0,0.0,Fungi__g__Pseudochaetosphaeronema(1.000)
+1,109,71,38,0.6513761467889908,0.3486238532110092,mixed,936,0.15902140672782875,Fungi__g__Rhizoctonia(0.248);Fungi__g__Narasimhella(0.240);Fungi__g__Tritirachium(0.235)
+2,26,7,19,0.2692307692307692,0.7307692307692307,mixed,147,0.4523076923076923,Fungi__g__Daldinia(0.312);Fungi__g__Metarhizium(0.307);Fungi__g__Hyphopichia(0.304)
+3,24,6,18,0.25,0.75,mixed,124,0.4492753623188406,Fungi__g__Debaryomyces(0.323);Fungi__g__Geastrum(0.316);Fungi__g__Rhytidhysteron(0.308)
+4,7,3,4,0.42857142857142855,0.5714285714285714,mixed,20,0.9523809523809523,Fungi__g__Neopestalotiopsis(0.444);Fungi__g__Clavispora(0.426);Fungi__g__Phyllosticta(0.423)

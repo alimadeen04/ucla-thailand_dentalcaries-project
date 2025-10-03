@@ -1,0 +1,3 @@
+condition,file,n_nodes,n_edges,n_communities,n_bacteria_dominant,n_fungi_dominant,n_mixed,mean_internal_density,median_internal_density
+F2D,F2D/cytoscape_bacteria_fungi_F2D.csv,357,4772,11,1,7,3,0.2755687014437904,0.09657320872274143
+F2F,F2F/cytoscape_bacteria_fungi_F2F.csv,357,5042,8,0,4,4,0.3840336188996525,0.30414838452333465

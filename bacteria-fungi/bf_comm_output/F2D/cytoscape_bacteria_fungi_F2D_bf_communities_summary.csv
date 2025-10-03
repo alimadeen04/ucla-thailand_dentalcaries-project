@@ -1,0 +1,12 @@
+community_id,size,bacteria_count,fungi_count,bacteria_fraction,fungi_fraction,label,internal_edges,internal_density,top3_influential
+7,1,1,0,1.0,0.0,bacteria-dominant,0,0.0,Bacteria__Peptostreptococcaceae_[XI][G-1](1.000)
+2,49,9,40,0.1836734693877551,0.8163265306122449,fungi-dominant,396,0.336734693877551,Fungi__g__Orbilia(0.255);Fungi__g__Myriangium(0.250);Fungi__g__Myrmecridium(0.242)
+3,42,4,38,0.09523809523809523,0.9047619047619048,fungi-dominant,601,0.6980255516840883,Fungi__g__Queiroziella(0.205);Fungi__g__Kodamaea(0.204);Fungi__g__Cephaliophora(0.200)
+4,31,2,29,0.06451612903225806,0.9354838709677419,fungi-dominant,424,0.9118279569892473,Fungi__g__Diaporthe(0.219);Fungi__g__Diplodia(0.214);Fungi__g__Lepidosphaeria(0.213)
+6,1,0,1,0.0,1.0,fungi-dominant,0,0.0,Fungi__g__Trichosporon(1.000)
+8,1,0,1,0.0,1.0,fungi-dominant,0,0.0,Fungi__g__Daldinia(1.000)
+9,1,0,1,0.0,1.0,fungi-dominant,0,0.0,Fungi__g__Phaeophleospora(1.000)
+10,1,0,1,0.0,1.0,fungi-dominant,0,0.0,Fungi__g__Trichobotrys(1.000)
+0,109,68,41,0.6238532110091743,0.3761467889908257,mixed,760,0.1291199456337071,Fungi__g__Gymnopilus(0.266);Fungi__g__Rhytidhysteron(0.258);Fungi__g__Lecanicillium(0.253)
+1,108,24,84,0.2222222222222222,0.7777777777777778,mixed,558,0.09657320872274143,Fungi__g__Peziza(0.275);Fungi__g__Letendraea(0.268);Fungi__g__Debaryomyces(0.259)
+5,13,7,6,0.5384615384615384,0.46153846153846156,mixed,67,0.8589743589743589,Fungi__g__Saccharomycopsis(0.355);Fungi__g__Edenia(0.346);Fungi__g__Cutaneotrichosporon(0.342)
